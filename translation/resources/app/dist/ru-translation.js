@@ -6176,6 +6176,19 @@
     "Level 2: Your charisma level increases job salary and rep gain. Also increases authentication speed by 20%": "Уровень 2: Уровень харизмы повышает зарплату и прирост репутации на работе. Также увеличивает скорость аутентификации на 20%",
     "Soft Reset!": "Мягкий сброс!",
     "Others": "Другие",
+    // Bitburner v3.0.2 UI strings
+    "Hack Success Chance": "Шанс успеха взлома",
+    "Hack Power": "Сила взлома",
+    "Grow Power": "Сила роста",
+    "Affects hack(), grow() and weaken()": "Влияет на hack(), grow() и weaken()",
+    "You do not have any files on any server.": "У вас нет файлов ни на одном сервере.",
+    "Enable save data backup reminder": "Включить напоминание о резервной копии",
+    "If disabled, we will not remind you to back up your save data.": "Если отключено, игра не будет напоминать о создании резервной копии сохранения.",
+    "Attempt to kidnap and ransom a high-profile target": "Попытаться похитить и потребовать выкуп за влиятельную цель",
+    "Your work will be lost.": "Несохранённый прогресс будет потерян.",
+    "You finished working for": "Вы закончили работу на",
+    "IPvGO winstreaks award favor by giving reputation that's immediately converted to favor. Max Rep Converted To Favor limits how much converted rep you can gain for a single faction, and determines converted rep gained per winstreak bonus.":
+      "Серии побед в IPvGO дают благосклонность, начисляя репутацию, которая сразу преобразуется в благосклонность. Лимит репутации для конвертации ограничивает объём такой репутации для одной фракции и определяет бонус за серию побед.",
   });
 
   const protectedSelector =
@@ -6371,6 +6384,52 @@
     if (jumperMessage) {
       const factionName = translations[jumperMessage[1]] || jumperMessage[1];
       return `Сначала научись ходить, прежде чем бегать. А прежде чем летать, нужно научиться бегать. Ищи ${factionName}.${jumperMessage[2]}`;
+    }
+
+    if (value.startsWith("New update!") || value.includes("## v3.0.2 Release:")) {
+      const updateMap = [
+        ["New update!", "Новое обновление!"],
+        ["Please report any bugs/issues through the GitHub repository", "Пожалуйста, сообщайте обо всех ошибках через репозиторий GitHub"],
+        ["or the #bug-report channel on Discord", "или в канал #bug-report в Discord"],
+        ["## v3.0.2 Release: 30 November 2026", "## Релиз v3.0.2: 30 ноября 2026"],
+        ["### BREAKING CHANGES", "### КРИТИЧЕСКИЕ ИЗМЕНЕНИЯ"],
+        ["### UI", "### ИНТЕРФЕЙС"],
+        ["### DOCUMENTATION", "### ДОКУМЕНТАЦИЯ"],
+        ["### CODEBASE/REFACTOR/WORKFLOW/JEST/TOOL/DEPS", "### КОДОВАЯ БАЗА И ИНСТРУМЕНТАРИЙ"],
+        ["Rename ns.singularity.exportGameBonus()", "Переименована функция ns.singularity.exportGameBonus()"],
+        ["Change how ns.dnet.getServerDetails returns depth of lab server; return migration progress in ns.dnet.induceServerMigration", "Изменено возвращение глубины сервера лаборатории в ns.dnet.getServerDetails; в ns.dnet.induceServerMigration возвращается прогресс миграции"],
+        ["Show data file names when opening darknet cache files", "Показываются имена файлов данных при открытии кэш-файлов даркнета"],
+        ['Improve visual effect of "SoA - Flood of Poseidon" augmentation', 'Улучшен визуальный эффект аугментации «SoA - Потоп Посейдона»'],
+        ["Show alert if browser is too outdated", "Добавлено предупреждение, если браузер слишком устарел"],
+        ["Fix: nano and vim open and save files on wrong servers in edge cases", "Исправлено: nano и vim открывали и сохраняли файлы не на тех серверах в редких случаях"],
+        ["Remove extra semicolon in Job page", "Удалена лишняя точка с запятой на странице «Работа»"],
+        ["Fix: Autocompletion does not work on scripts when autocompleting a filepath", "Исправлено: автодополнение не работало для скриптов при дополнении пути к файлу"],
+        ["Fix: Stock market UI crashes when using long currency symbol", "Исправлено: сбой интерфейса фондового рынка при длинном символе валюты"],
+        ["Correct text for kidnap crime description and update work header in CharacterOverview", "Исправлен текст описания преступления «Похищение» и обновлён заголовок работы в обзоре персонажа"],
+        ["Make tutorial content scrollable", "Добавлена прокрутка содержимого обучения"],
+        ["Show informational message in file diagnostic popup when there are no scripts on any server", "Показывается сообщение в диагностике файлов, если ни на одном сервере нет скриптов"],
+        ["Disable docs back button if empty history", "Кнопка «Назад» в документации отключается при пустой истории"],
+        ["Prevent accidental pastes when closing an editor tab with middle mouse button", "Предотвращена случайная вставка текста при закрытии вкладки редактора средней кнопкой мыши"],
+        ["Add an easter egg to the glitch", "Добавлена пасхалка к глитчу"],
+        ["Fix: Darknet UI draws connections between hidden servers", "Исправлено: интерфейс даркнета рисовал связи между скрытыми серверами"],
+        ["Fix: Darknet UI allows authentication of hidden servers", "Исправлено: интерфейс даркнета позволял аутентификацию скрытых серверов"],
+        ["Improve script visibility and searchability in the darknet", "Улучшена видимость и поиск скриптов в даркнете"],
+        ["Disable docs home button if already on home", "Кнопка «Home» в документации отключается, если уже открыта главная"],
+        ["Fix: Darknet server connections are drawn incorrectly", "Исправлено: связи серверов даркнета отображались некорректно"],
+        ["Always print result to terminal when manually solving contract succeeds", "Результат успешного ручного решения контракта всегда выводится в терминал"],
+        ["Add achievement for visiting The Void", "Добавлено достижение за посещение Бездны (The Void)"],
+        ["Add reminder for backing up save data", "Добавлено напоминание о резервной копировании сохранения"],
+        ["Add clarifying message when running port openers on home", "Добавлено поясняющее сообщение при запуске программ взлома портов на home"],
+        ["Add catppuccin mocha theme", "Добавлена тема оформления Catppuccin Mocha"],
+        ["Add price history chart to stock market", "Добавлен график истории цен на фондовом рынке"],
+        ["Update names of hacking-related multipliers", "Обновлены названия множителей, связанных со взломом"],
+        ["ELECTRON: Show confirmation dialog before leaving", "ELECTRON: Добавлено окно подтверждения перед выходом"],
+      ];
+      let out = value;
+      for (const [src, dst] of updateMap) {
+        if (out.includes(src)) out = out.split(src).join(dst);
+      }
+      return out;
     }
 
     let translated = value

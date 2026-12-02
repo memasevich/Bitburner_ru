@@ -343,6 +343,63 @@ if (Test-Path $MainJsPath) {
     }
 }
 
+# Patch menu.js to translate top Electron menu safely without overwriting 3.0.2 logic
+$MenuJsPath = Join-Path $AppDir "menu.js"
+if (Test-Path $MenuJsPath) {
+    $menuContent = [System.IO.File]::ReadAllText($MenuJsPath, [System.Text.Encoding]::UTF8)
+    if ($menuContent -match 'label:\s*"File"') {
+        $menuReplacements = [ordered]@{
+            'label: "File"' = 'label: "Файл"'
+            'label: "Save Game"' = 'label: "Сохранить игру"'
+            'label: "Export Save"' = 'label: "Экспорт сохранения"'
+            'label: "Export Scripts"' = 'label: "Экспорт скриптов"'
+            'label: "Load Last Save"' = 'label: "Загрузить последнее сохранение"'
+            'label: "Load From File"' = 'label: "Загрузить из файла"'
+            'buttonLabel: "Load"' = 'buttonLabel: "Загрузить"'
+            'label: "Load From Steam Cloud"' = 'label: "Загрузить из Steam Cloud"'
+            'label: "Auto-Save to Disk"' = 'label: "Автосохранение на диск"'
+            'label: "Auto-Save to Steam Cloud"' = 'label: "Автосохранение в Steam Cloud"'
+            'label: "Restore Newest on Load"' = 'label: "Восстанавливать новейшее при загрузке"'
+            'label: "Open Directory"' = 'label: "Открыть папку"'
+            'label: "Open Game Directory"' = 'label: "Папка игры"'
+            'label: "Open Saves Directory"' = 'label: "Папка сохранений"'
+            'label: "Open Logs Directory"' = 'label: "Папка логов"'
+            'label: "Open Data Directory"' = 'label: "Папка данных"'
+            'label: "Quit"' = 'label: "Выход"'
+            'label: "Edit"' = 'label: "Правка"'
+            'label: "Undo"' = 'label: "Отменить"'
+            'label: "Redo"' = 'label: "Повторить"'
+            'label: "Cut"' = 'label: "Вырезать"'
+            'label: "Copy"' = 'label: "Копировать"'
+            'label: "Paste"' = 'label: "Вставить"'
+            'label: "Select All"' = 'label: "Выделить всё"'
+            'label: "View"' = 'label: "Вид"'
+            'label: "Fullscreen (Alt)"' = 'label: "Полный экран (Alt)"'
+            'label: "Fullscreen"' = 'label: "Полный экран"'
+            'label: "Zoom In (non numpad)"' = 'label: "Увеличить (без NumPad)"'
+            'label: "Zoom In"' = 'label: "Увеличить"'
+            'label: "Zoom Out (non numpad)"' = 'label: "Уменьшить (без NumPad)"'
+            'label: "Zoom Out"' = 'label: "Уменьшить"'
+            'label: "Reset Zoom (non numpad)"' = 'label: "Сбросить масштаб (без NumPad)"'
+            'label: "Reset Zoom"' = 'label: "Сбросить масштаб"'
+            'label: "Autohide top menu"' = 'label: "Автоскрытие верхнего меню"'
+            'label: "Reloads"' = 'label: "Перезагрузка"'
+            'label: "Reload && Kill All Scripts"' = 'label: "Перезагрузить и остановить все скрипты"'
+            'label: "Reload"' = 'label: "Перезагрузить"'
+            'label: "Debug"' = 'label: "Отладка"'
+            'label: "File Log Level"' = 'label: "Уровень логов в файл"'
+            'label: "Console Log Level"' = 'label: "Уровень логов в консоль"'
+            'label: "Activate"' = 'label: "Активировать"'
+            'label: "Delete Steam Cloud Data"' = 'label: "Удалить данные Steam Cloud"'
+        }
+        foreach ($kv in $menuReplacements.GetEnumerator()) {
+            $menuContent = $menuContent.Replace($kv.Key, $kv.Value)
+        }
+        [System.IO.File]::WriteAllText($MenuJsPath, $menuContent, [System.Text.UTF8Encoding]::new($false))
+        Write-Ok "menu.js переведён на русский язык."
+    }
+}
+
 Write-Host ""
 Write-Host "=====================================================" -ForegroundColor Green
 Write-Host "   Русификатор Bitburner успешно установлен!         " -ForegroundColor Green

@@ -6,11 +6,11 @@
 
 <p align="center">
   Русификатор игры и бесплатный интерактивный курс JavaScript для начинающих.
-  <br />Версия игры: <b>Bitburner v3.0.1 / v3.0.2</b> · Русификатор: <b>0.2.4 — RU by memasevich</b>
+  <br />Версия игры: <b>Bitburner v3.0.1 / v3.0.2</b> · Русификатор: <b>0.2.5 — RU by memasevich</b>
 </p>
 
 <p align="center">
-  <a href="https://github.com/memasevich/Bitburner_ru/raw/refs/heads/main/downloads/Bitburner-RU-v0.2.4.zip"><b>⬇ Скачать русификатор (.zip)</b></a>
+  <a href="https://github.com/memasevich/Bitburner_ru/raw/refs/heads/main/downloads/Bitburner-RU-v0.2.5.zip"><b>⬇ Скачать русификатор (.zip)</b></a>
   &nbsp; · &nbsp;
   <a href="https://github.com/memasevich/Bitburner_ru/tree/main/translation/resources/app"><b>📁 Где лежат файлы перевода</b></a>
   &nbsp; · &nbsp;
@@ -22,7 +22,7 @@
 ## Как установить перевод
 
 1. **Закройте Bitburner**, если игра запущена.
-2. Скачайте [архив русификатора (.zip)](https://github.com/memasevich/Bitburner_ru/raw/refs/heads/main/downloads/Bitburner-RU-v0.2.4.zip) и **полностью распакуйте** его в любую папку (например, на Рабочий стол).
+2. Скачайте [архив русификатора (.zip)](https://github.com/memasevich/Bitburner_ru/raw/refs/heads/main/downloads/Bitburner-RU-v0.2.5.zip) и **полностью распакуйте** его в любую папку (например, на Рабочий стол).
 3. Запустите **`Установить_русификатор.bat`**.
 4. Установщик сам найдёт папку с игрой в Steam, сделает резервную копию `app.asar.bak`, распакует ресурсы Bitburner `v3.0.2` и подключит русский перевод.
 5. Запустите игру через Steam.
@@ -91,6 +91,11 @@
 
 <details>
 <summary>История обновлений</summary>
+
+### 0.2.5
+
+- Переведены новые строки **Bitburner v3.0.2**: окно списка изменений `New update!`, новые множители взлома (`Hack Power`, `Grow Power`, `Hack Success Chance`), напоминание о резервной копии и подсказки.
+- Добавлен перевод верхнего меню окна (`Файл / Правка / Вид / Перезагрузка / Отладка`).
 
 ### 0.2.4
 
