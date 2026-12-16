@@ -5,6 +5,13 @@
   // touch terminal commands, Netscript, filenames, server names, save data, or
   // text inside the script editor.
   const translations = Object.freeze({
+    // Bitburner v3.0.2: additional UI text.
+    "The new program can be found on your home computer.": "Новая программа доступна на вашем домашнем компьютере.",
+    "Gameplay": "Игровой процесс",
+    "Interface": "Интерфейс",
+    "Tutorial": "Обучение",
+    "Repeat Tutorial": "Пройти обучение заново",
+    "Suppress pop-ups on game start": "Скрывать всплывающие окна при запуске игры",
     // Tutorial: hacking and script editor
     "You are now attempting to hack the server. Performing a hack takes time and only has a certain percentage chance of success. This time and success chance is determined by a variety of factors, including your hacking skill and the server's security level.": "Вы пытаетесь взломать сервер. Взлом занимает время и имеет определённый шанс на успех. Время и вероятность успеха зависят от ряда факторов, в том числе от вашего навыка взлома и уровня защиты сервера.",
     "If your attempt to hack the server is successful, you will steal a certain percentage of the server's total money. This percentage is affected by your hacking skill and the server's security level.": "Если взлом сервера завершится успешно, вы украдёте часть всех денег на сервере. Размер этой части зависит от вашего навыка взлома и уровня защиты сервера.",
