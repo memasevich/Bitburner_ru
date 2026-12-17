@@ -5,6 +5,17 @@
   // touch terminal commands, Netscript, filenames, server names, save data, or
   // text inside the script editor.
   const translations = Object.freeze({
+    // Bitburner 3.0.2: Create Program and overview gaps.
+    "Agi": "Пров",
+    "Cha": "Хар",
+    "Def": "Защ",
+    "Dex": "Лов",
+    "Int": "Инт",
+    "Str": "Сил",
+    "This program cracks open FTP ports by exploiting weak credentials": "Игровая программа открывает порты FTP, используя слабые учетные данные",
+    "This virus opens SQL ports by injecting malicious code into databases": "Игровой вирус открывает порты SQL, внедряя вредоносный код в базы данных",
+    "This virus opens up HTTP ports by exploiting web servers' vulnerabilities": "Игровой вирус открывает порты HTTP, используя уязвимости веб-серверов",
+    "hashes": "хешей",
     // Bitburner v3.0.2: additional UI text.
     "The new program can be found on your home computer.": "Новая программа доступна на вашем домашнем компьютере.",
     "Gameplay": "Игровой процесс",
