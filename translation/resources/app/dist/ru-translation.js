@@ -1816,9 +1816,20 @@
     "This program executes a brute force attack that opens SSH ports":
       "Эта программа выполняет атаку перебором и открывает порты SSH",
     "This program cracks open FTP ports": "Эта программа взламывает порты FTP",
+    "This program cracks open FTP ports by exploiting weak credentials":
+      "Эта программа взламывает порты FTP, используя слабые учётные данные.",
     "This program opens SMTP ports by redirecting data": "Эта программа открывает порты SMTP, перенаправляя данные",
     "This virus opens up HTTP ports": "Этот вирус открывает порты HTTP",
+    "This virus opens up HTTP ports by exploiting web servers' vulnerabilities":
+      "Этот вирус открывает порты HTTP, используя уязвимости веб-серверов.",
     "This virus opens SQL ports": "Этот вирус открывает порты SQL",
+    "This virus opens SQL ports by injecting malicious code into databases":
+      "Этот вирус открывает порты SQL, внедряя вредоносный код в базы данных.",
+    "The new program can be found on your home computer.":
+      "Новая программа доступна на вашем домашнем компьютере.",
+    "hashes": "хэшей",
+    "The Hacknet is a global, decentralized network of machines. It is used by hackers around the world to perform cyberattacks without the fear of being traced.":
+      "Hacknet — это глобальная децентрализованная сеть машин. Хакеры по всему миру используют её для кибератак, не опасаясь быть отслеженными.",
     "This program allows you to use the scan-analyze command with a depth up to 5":
       "Эта программа позволяет использовать команду scan-analyze с глубиной до 5",
     "This program allows you to use the scan-analyze command with a depth up to 10":
@@ -6189,6 +6200,76 @@
     "You finished working for": "Вы закончили работу на",
     "IPvGO winstreaks award favor by giving reputation that's immediately converted to favor. Max Rep Converted To Favor limits how much converted rep you can gain for a single faction, and determines converted rep gained per winstreak bonus.":
       "Серии побед в IPvGO дают благосклонность, начисляя репутацию, которая сразу преобразуется в благосклонность. Лимит репутации для конвертации ограничивает объём такой репутации для одной фракции и определяет бонус за серию побед.",
+    "This page displays a list of all of your scripts that are currently running across every machine. It also provides information about each script's production. The scripts are categorized by the hostnames of the servers on which they are running.":
+      "На этой странице показан список всех ваших скриптов, которые сейчас выполняются на всех машинах. Здесь также приведена информация о производительности каждого скрипта. Скрипты сгруппированы по именам хостов серверов, на которых они выполняются.",
+    "Cores increase the effectiveness of grow(), weaken(), and share() on a server":
+      "Ядра повышают эффективность grow(), weaken() и share() на сервере.",
+    "\"Cores increase the effectiveness of grow(), weaken(), and share() on a server\"":
+      "«Ядра повышают эффективность grow(), weaken() и share() на сервере»",
+    "Achievements are persistent rewards for various actions and challenges. A limited number of Bitburner achievements have corresponding achievements in Steam.": "Достижения — это постоянные награды за различные действия и испытания. Лишь некоторые достижения Bitburner имеют аналоги в Steam.",
+    "Unavailable": "Недоступные",
+    "Secret": "Секретные",
+    "additional achievement": "дополнительное достижение",
+    "additional achievements": "дополнительных достижений",
+    "Diagnose Files": "Диагностика файлов",
+    "Repeat Tutorial": "Пройти обучение заново",
+    "Suppress pop-ups on game start": "Подавлять всплывающие окна при запуске игры",
+    "Beautify": "Форматировать",
+    "Save game": "Сохранить игру",
+    "Visit The Void": "Посетите Бездну (The Void)",
+    " hidden behind content you don't have access to.": " скрыто за контентом, к которому у вас нет доступа.",
+    "Corporatocracy": "Корпортократия",
+    "Hacktocracy": "Хактократия",
+    "Acquire SF1.1": "Получите SF1.1",
+    "Acquire SF2.1": "Получите SF2.1",
+    "Acquire SF3.1": "Получите SF3.1",
+    "Acquire SF4.1": "Получите SF4.1",
+    "Acquire SF5.1": "Получите SF5.1",
+    "Acquire SF6.1": "Получите SF6.1",
+    "Acquire SF7.1": "Получите SF7.1",
+    "Acquire SF8.1": "Получите SF8.1",
+    "Acquire SF9.1": "Получите SF9.1",
+    "Acquire SF10.1": "Получите SF10.1",
+    "Acquire SF11.1": "Получите SF11.1",
+    "Acquire SF12.1": "Получите SF12.1",
+    "Acquire SF13.1": "Получите SF13.1",
+    "Acquire SF14.1": "Получите SF14.1",
+    "Acquire SF15.1": "Получите SF15.1",
+    "I never asked for this": "Я об этом не просил",
+    "I asked for this": "Я сам этого попросил",
+    "Have 100 augmentations installed at once.": "Установите 100 аугментаций одновременно.",
+    "Have 40 augmentations queued at once.": "Поставьте в очередь 40 аугментаций одновременно.",
+    "Neuroflux is love, Neuroflux is life": "NeuroFlux — это любовь, NeuroFlux — это жизнь",
+    "Wolf of Wall Street": "Волк с Уолл-стрит",
+    "You'll need upgrade for this one": "Для этого понадобится улучшение",
+    "Gangster": "Гангстер",
+    "Don": "Дон",
+    "A small 150b loan": "Небольшой кредит на 150b",
+    "Have a division with 3000 employees.": "Имейте подразделение с 3000 сотрудников.",
+    "Reach intelligence level 255.": "Достигните 255 уровня интеллекта.",
+    "Reach maximum level of Overclock.": "Достигните максимального уровня Overclock.",
+    "You should really spend those...": "Тебе действительно стоит их потратить...",
+    "Have 100 000 unspent Bladeburner skill points.": "Имейте 100 000 неиспользованных очков навыков Bladeburner.",
+    "The improved hacker": "Улучшенный хакер",
+    "That's the new limit": "Вот это новый предел",
+    "What a waste": "Какая трата",
+    "Too many options": "Слишком много вариантов",
+    "Spend 1h straight on the BitVerse.": "Проведите 1 час в BitVerse без перерыва.",
+    "Speed demon": "Демон скорости",
+    "Destroy a BitNode in under 2 days.": "Уничтожьте BitNode менее чем за 2 дня.",
+    "Destroy BN3 without creating a corporation.": "Уничтожьте BN3, не создавая корпорацию.",
+    "Destroy BN6 without joining the Bladeburner division.": "Уничтожьте BN6, не вступая в подразделение Bladeburner.",
+    "Destroy BN7 without joining the Bladeburner division.": "Уничтожьте BN7, не вступая в подразделение Bladeburner.",
+    "Destroy BN8 without purchasing the 4S market data.": "Уничтожьте BN8, не покупая данные рынка 4S.",
+    "Destroy BN9 without converting hashes from hacknet servers into money or using hacknet nodes.": "Уничтожьте BN9, не конвертируя хэши серверов Hacknet в деньги и не используя узлы Hacknet.",
+    "Edit your savefile.": "Отредактируйте файл сохранения.",
+    "Have $1Q (not $1q) on your home computer.": "Имейте $1Q (а не $1q) на домашнем компьютере.",
+    "Here you can purchase Hacknet Nodes, specialized machines that can connect and contribute their resoures to the Hacknet network. They allow you to take a small percentage of profits from hacks performed on the network. Essentially, you are renting out your Nodes' computing power.": "Здесь можно купить узлы Hacknet — специализированные машины, которые подключаются к сети Hacknet и предоставляют ей свои ресурсы. Они позволяют получать небольшой процент прибыли от взломов в сети. По сути, вы сдаёте вычислительную мощность своих узлов в аренду.",
+    "Hacknet Nodes passively earn you money, even when you're offline. You can upgrade Hacknet Nodes to increase their earnings.": "Узлы Hacknet пассивно приносят деньги, даже когда вы не в игре. Узлы можно улучшать, чтобы увеличить их доход.",
+    "Sort Alphabetically": "Сортировать по алфавиту",
+    "Sort by Time of Acquisition": "Сортировать по времени получения",
+    "Sorts the Augmentations alphabetically": "Сортирует аугментации по алфавиту",
+    "Highest charge: N/A": "Максимальный заряд: N/A",
   });
 
   const protectedSelector =
@@ -6199,6 +6280,19 @@
   // those sentences are translated as a unit instead of being assembled from
   // dangerous fragments such as "and" or " of ".
   const normalizeDocumentationText = (value) => value.replace(/\s+/g, " ").trim();
+  let isDocumentationPage = false;
+
+  function updateDocumentationPage() {
+    const buttons = document.querySelectorAll("button");
+    let hasBack = false;
+    let hasHome = false;
+    for (let i = 0; i < buttons.length; i++) {
+      const text = normalizeDocumentationText(buttons[i].textContent || "");
+      if (text === "Назад") hasBack = true;
+      else if (text === "Home") hasHome = true;
+    }
+    isDocumentationPage = hasBack && hasHome;
+  }
   const normalizedTranslations = new Map(
     Object.entries(translations)
       .filter(([source]) => source.length >= 12 && /\s/.test(source))
@@ -6212,6 +6306,7 @@
   // documentation sidecar handles those blocks; keep the old dynamic fallback
   // for the rest of the UI only.
   function isDocumentationTextNode(node) {
+    if (isDocumentationPage) return true;
     const element = node && (node.nodeType === Node.TEXT_NODE ? node.parentElement : node);
     if (!element) return false;
     if (element.closest && element.closest("#untyped-react-markdown-root, .markdown, [class*='markdown'], [class*='doc'], [class*='Doc']")) return true;
@@ -6625,6 +6720,7 @@
     // Re-apply the credit so the Electron window title keeps the RU marker.
     ensureTitle();
     window.setInterval(ensureTitle, 500);
+    updateDocumentationPage();
     scan(document.body);
     translateDocumentationHeadings();
     annotateTerminalVersion();
@@ -6660,6 +6756,7 @@
           scanTimer = null;
           const nodes = pendingNodes;
           pendingNodes = [];
+          updateDocumentationPage();
           for (let i = 0; i < nodes.length; i++) {
             scan(nodes[i]);
           }
@@ -6676,7 +6773,7 @@
       }
     });
     observer.observe(document.body, { childList: true, subtree: true, characterData: true });
-    window.BitburnerRussianTranslation = { version: "0.2.2", translations };
+    window.BitburnerRussianTranslation = { version: "0.2.6", translations };
   }
 
   if (document.readyState === "loading") {

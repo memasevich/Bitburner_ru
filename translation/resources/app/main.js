@@ -1,6 +1,6 @@
 /* eslint-disable no-process-exit */
 /* eslint-disable @typescript-eslint/no-var-requires */
-const { app, dialog, BrowserWindow, ipcMain, protocol, net } = require("electron");
+const { app, dialog, BrowserWindow, ipcMain, protocol, net, shell } = require("electron");
 
 const log = require("electron-log");
 log.catchErrors();
@@ -19,7 +19,7 @@ app.on("window-all-closed", () => {
   process.exit(0);
 });
 
-require("./steamworksUtils");
+const { MissingVcRuntimeError } = require("./steamworksUtils");
 const gameWindow = require("./gameWindow");
 const utils = require("./utils");
 const updater = require("./updater");
@@ -100,7 +100,6 @@ function setStopProcessHandler(window) {
       }
     }
 
-    // Check for translation updates quietly in the background
     setTimeout(() => {
       if (window && !window.isDestroyed()) {
         updater.checkForUpdates(window).catch((err) => {
@@ -271,13 +270,20 @@ app.on("ready", async () => {
   } else {
     window = await startWindow(process.argv.includes("--no-scripts"));
     if (global.steamworksError) {
-      await dialog.showMessageBox(window, {
+      const buttons = ["ОК"];
+      if (global.steamworksError instanceof MissingVcRuntimeError) {
+        buttons.push("Скачать Visual C++ v14 Redistributable");
+      }
+      const { response } = await dialog.showMessageBox(window, {
         title: "Bitburner",
         message: "Не удалось подключиться к Steam",
-        detail: `${global.steamworksError.message}\n\nВы не сможете получать достижения, пока не устраните эту проблему и не перезапустите игру.`,
+        detail: `${global.steamworksError.message}\n\nSteam Cloud и достижения Steam не будут работать, пока проблема не будет устранена, а игра не будет перезапущена.`,
         type: "warning",
-        buttons: ["ОК"],
+        buttons,
       });
+      if (response === 1) {
+        await shell.openExternal("https://aka.ms/vc14/vc_redist.x64.exe");
+      }
     }
   }
 });
